@@ -7,7 +7,6 @@
 [![Google Gemini](https://img.shields.io/badge/Google%20Gemini-2.5%20Flash-4285f4?style=for-the-badge&logo=google)](https://aistudio.google.com/)
 
 > **Live Application:** [https://airwise-xi.vercel.app/](https://airwise-xi.vercel.app/)  
-> **Repository:** [https://github.com/adarsh-clush/AIRWISE](https://github.com/adarsh-clush/AIRWISE)
 
 AIRWISE is a production-minded urban air-quality intelligence and family protection platform built for **Hack2Skill PromptWars Virtual — Challenge 06: Urban Air Quality Assistant**. It transforms real environmental information into personalized, explainable, and practical decisions to help individuals and families reduce their exposure to urban air pollution.
 
